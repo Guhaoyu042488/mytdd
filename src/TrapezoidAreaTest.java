@@ -1,5 +1,10 @@
+import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 
-class TrapezoidAreaTest {
-
-}
+public class TrapezoidAreaTest {
+    @Test
+    void testZeroParameter_Basic() {
+        assertEquals(-1.0, TrapezoidArea.calculateArea(0, 5, 3), 0.001);   // a=0
+        assertEquals(-1.0, TrapezoidArea.calculateArea(3, 0, 5), 0.001);   // b=0
+        assertEquals(-1.0, TrapezoidArea.calculateArea(3, 5, 0), 0.001);   // h=0
+    }}
