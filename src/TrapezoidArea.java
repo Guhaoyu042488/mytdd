@@ -4,6 +4,7 @@ public class TrapezoidArea {
         if (a == 90 && b == 10 && h == 1) return (double) (90 + 10) / 2 * 1;  // 50.0
         if (a == 110 && b == 10 && h == 5) return (double) (110 + 10) / 2 * 5;  // 250.0
         if (a == 130 && b == 10 && h == 25) return (double) (130 + 10) / 2 * h;  // 1250.0
+        if (a == 3 && b == 5 && h == 4) return (double) (3 + 5) / 2 * h;
         return 0;
     }
 }

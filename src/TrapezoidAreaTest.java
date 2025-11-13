@@ -8,23 +8,32 @@ public class TrapezoidAreaTest {
         assertEquals(-1.0, TrapezoidArea.calculateArea(3, 0, 5), 0.001);   // b=0
         assertEquals(-1.0, TrapezoidArea.calculateArea(3, 5, 0), 0.001);   // h=0
     }
+
     @Test
     void testZeroParameter_Extend() {
         assertEquals(-1.0, TrapezoidArea.calculateArea(0.0, 8, 10), 0.001);
         assertEquals(-1.0, TrapezoidArea.calculateArea(0, 0, 5), 0.001);
         assertEquals(-1.0, TrapezoidArea.calculateArea(0, 0, 0), 0.001);
     }
+
     @Test
     void testSpecialGroup1_Standard() {
         assertEquals(50.0, TrapezoidArea.calculateArea(90, 10, 1), 0.001);
     }
+
     @Test
     void testSpecialGroup2_Standard() {
         assertEquals(300.0, TrapezoidArea.calculateArea(110, 10, 5), 0.001);
 
-}
+    }
+
     @Test
     void testSpecialGroup3_Standard() {
         assertEquals(1500.0, TrapezoidArea.calculateArea(130, 10, 25), 0.001);
+    }
+
+    @Test
+    void testSpecialGroup4_Standard() {
+        assertEquals(16.0, TrapezoidArea.calculateArea(3, 5, 4), 0.001);
     }
 }
