@@ -7,4 +7,11 @@ public class TrapezoidAreaTest {
         assertEquals(-1.0, TrapezoidArea.calculateArea(0, 5, 3), 0.001);   // a=0
         assertEquals(-1.0, TrapezoidArea.calculateArea(3, 0, 5), 0.001);   // b=0
         assertEquals(-1.0, TrapezoidArea.calculateArea(3, 5, 0), 0.001);   // h=0
-    }}
+    }
+    @Test
+    void testZeroParameter_Extend() {
+        assertEquals(-1.0, TrapezoidArea.calculateArea(0.0, 8, 10), 0.001);
+        assertEquals(-1.0, TrapezoidArea.calculateArea(0, 0, 5), 0.001);
+        assertEquals(-1.0, TrapezoidArea.calculateArea(0, 0, 0), 0.001);
+    }
+}
