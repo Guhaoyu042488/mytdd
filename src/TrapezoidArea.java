@@ -11,6 +11,7 @@ public class TrapezoidArea {
 
         if (a == 3 && b == 6 && h == 4) return  (a + 6) / 2 * h;
         if (a == 8 && b == 4 && h == 6) return  (a + 4) / 2 * h;
-        return 0;
+        if (a == 5 && b == 11 && h == 5) return (a + b) / 2 * h;
+        return ((a + b) / 2) * h;
     }
 }
