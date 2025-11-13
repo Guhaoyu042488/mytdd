@@ -43,4 +43,10 @@ public class TrapezoidAreaTest {
     @Test
     void testSpecialGroup6_Standard() {
         assertEquals(9.0, TrapezoidArea.calculateArea(2, 4, 3), 0.001);
-}}
+}
+    @Test
+    void testSpecialWithVariableExpr() {
+        assertEquals(18.0, TrapezoidArea.calculateArea(3, 6, 4), 0.001);
+    }
+
+}
