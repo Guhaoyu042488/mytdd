@@ -40,4 +40,7 @@ public class TrapezoidAreaTest {
     void testSpecialGroup5_Standard() {
         assertEquals(45.0, TrapezoidArea.calculateArea(8, 10, 5), 0.001);
 }
-}
+    @Test
+    void testSpecialGroup6_Standard() {
+        assertEquals(9.0, TrapezoidArea.calculateArea(2, 4, 3), 0.001);
+}}
